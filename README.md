@@ -2,6 +2,8 @@
 
 Aplicación de escritorio ligera para escanear fotos de hojas de papel: recorta el documento automáticamente (detección de bordes + corrección de perspectiva), mejora la imagen y la exporta a **PDF** o a **SVG** vectorizado.
 
+![Captura de fotoaPDF](docs/screenshot.png)
+
 ## Características
 
 - Detección automática de bordes del documento y corrección de perspectiva
